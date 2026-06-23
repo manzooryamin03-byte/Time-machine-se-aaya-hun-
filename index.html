@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⏳ Time Machine Mission ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+width:90%;
+max-width:850px;
+padding:40px;
+border-radius:25px;
+text-align:center;
+}
+
+.slide{display:none;}
+.slide.active{
+display:block;
+animation:fade .8s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+h1{
+margin-bottom:20px;
+color:#00e5ff;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+}
+
+button{
+margin-top:25px;
+padding:14px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:#00e5ff;
+}
+
+#final{
+margin-top:25px;
+font-size:24px;
+font-weight:bold;
+color:#00ff95;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="slide active" id="s1">
+<h1>⏳ Time Machine Activated</h1>
+
+<p>
+Hello Meri Jaan ❤️
+
+Main future se aaya hoon.
+
+Aur future mein maine ek bahut badi problem dekhi...
+
+Aap mujhse naraz thi. 😭
+</p>
+
+<button onclick="next(2)">Continue ➜</button>
+</div>
+
+<div class="slide" id="s2">
+<h1>📡 Future Report</h1>
+
+<p>
+Year 2050 ki report kehti hai:
+
+Jab Meri Jaan naraz hoti hai,
+
+toh duniya 73% kam khoobsurat lagti hai.
+
+Aur meri smile 100% gayab ho jaati hai. 😭
+</p>
+
+<button onclick="next(3)">Continue ➜</button>
+</div>
+
+<div class="slide" id="s3">
+<h1>🤖 AI Analysis</h1>
+
+<p>
+Super Computer ne analysis kiya:
+
+Reason of sadness:
+"Missing Meri Jaan"
+
+Solution:
+"Sorry bolo aur mana lo." 🥺❤️
+
+System ne mujhe 999 baar sorry bolne ki advice di hai.
+</p>
+
+<button onclick="next(4)">Continue ➜</button>
+</div>
+
+<div class="slide" id="s4">
+<h1>🚀 Mission Recovery</h1>
+
+<p>
+Objective:
+
+✔ Galti accept karna
+
+✔ Meri Jaan ko hasana
+
+✔ Maafi paana
+
+✔ Wapas favourite insaan banna ❤️
+</p>
+
+<button onclick="next(5)">Continue ➜</button>
+</div>
+
+<div class="slide" id="s5">
+<h1>❤️ Final Transmission</h1>
+
+<p>
+Meri Jaan,
+
+Galti meri thi.
+
+Lekin pyaar bhi mera hi hai.
+
+Aap meri favourite notification,
+favourite smile,
+aur favourite insaan ho.
+
+Please mujhe maaf kar do. 🥺❤️
+</p>
+
+<button onclick="finish()">
+Transmit Forgiveness ❤️
+</button>
+
+<div id="final"></div>
+
+</div>
+
+</div>
+
+<script>
+
+function next(num){
+document.querySelectorAll(".slide").forEach(x=>{
+x.classList.remove("active");
+});
+
+document.getElementById("s"+num).classList.add("active");
+}
+
+function finish(){
+document.getElementById("final").innerHTML=
+"🎉 SIGNAL RECEIVED 🎉<br><br>Forgiveness Accepted ❤️<br><br>Timeline Restored Successfully 🥹❤️";
+}
+
+</script>
+
+</body>
+</html>
